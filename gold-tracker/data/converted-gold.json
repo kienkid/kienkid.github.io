@@ -1379,6 +1379,14 @@
       "usdVnd": 26030,
       "xauFilled": true,
       "fxFilled": false
+    },
+    {
+      "date": "2026-11-29",
+      "value": 115016097,
+      "xauUsdOz": 3664.9,
+      "usdVnd": 26030,
+      "xauFilled": true,
+      "fxFilled": false
     }
   ],
   "premium": [
@@ -2532,6 +2540,13 @@
     },
     {
       "date": "2026-11-28",
+      "dojiSell": 134500000,
+      "converted": 115016097,
+      "diffVnd": 19483903,
+      "diffPct": 16.94
+    },
+    {
+      "date": "2026-11-29",
       "dojiSell": 134500000,
       "converted": 115016097,
       "diffVnd": 19483903,
