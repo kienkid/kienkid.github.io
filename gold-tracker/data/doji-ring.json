@@ -1387,6 +1387,14 @@
       "spreadAvg": null,
       "src": "giavang24k",
       "capturedAt": "2026-12-05T23:37:50+07:00"
+    },
+    {
+      "date": "2026-12-06",
+      "sell": 138000000,
+      "buy": 133000000,
+      "spreadAvg": null,
+      "src": "giavang24k",
+      "capturedAt": "2026-12-06T23:37:48+07:00"
     }
   ]
 }
