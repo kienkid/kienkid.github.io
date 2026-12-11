@@ -1470,9 +1470,17 @@
     },
     {
       "date": "2026-12-10",
-      "value": 121613051,
-      "xauUsdOz": 3858.8,
+      "value": 116034759,
+      "xauUsdOz": 3681.8,
       "usdVnd": 26140,
+      "xauFilled": false,
+      "fxFilled": false
+    },
+    {
+      "date": "2026-12-11",
+      "value": 116212318,
+      "xauUsdOz": 3681.8,
+      "usdVnd": 26180,
       "xauFilled": true,
       "fxFilled": false
     }
@@ -2709,6 +2717,20 @@
       "converted": 122031764,
       "diffVnd": 13968236,
       "diffPct": 11.45
+    },
+    {
+      "date": "2026-12-10",
+      "dojiSell": 136500000,
+      "converted": 116034759,
+      "diffVnd": 20465241,
+      "diffPct": 17.64
+    },
+    {
+      "date": "2026-12-11",
+      "dojiSell": 136500000,
+      "converted": 116212318,
+      "diffVnd": 20287682,
+      "diffPct": 17.46
     }
   ]
 }
