@@ -1,33 +1,33 @@
 {
   "schemaVersion": 2,
   "sample": false,
-  "lastUpdated": "2026-12-12T07:51:50+07:00",
+  "lastUpdated": "2026-12-13T06:25:05+07:00",
   "lastMode": "append",
   "timezone": "Asia/Ho_Chi_Minh",
   "startDate": "2026-06-11",
   "sources": {
     "doji": {
       "status": "ok",
-      "lastSuccess": "2026-12-12T07:51:45+07:00",
+      "lastSuccess": "2026-12-13T06:24:29+07:00",
       "source": "giavang24k",
-      "message": "range=7d: added 1 day(s) (2026-12-12 → 2026-12-12)"
+      "message": "range=7d: added 1 day(s) (2026-12-13 → 2026-12-13)"
     },
     "xau": {
       "status": "ok",
-      "lastSuccess": "2026-12-12T07:51:49+07:00",
+      "lastSuccess": "2026-12-13T06:25:03+07:00",
       "source": "yahoo:GC=F",
-      "message": "yahoo:GC=F: added 1 day(s) (2026-12-11 → 2026-12-11)"
+      "message": "yahoo:GC=F: added 0 day(s)"
     },
     "fx": {
       "status": "ok",
-      "lastSuccess": "2026-12-12T07:51:50+07:00",
+      "lastSuccess": "2026-12-13T06:25:05+07:00",
       "message": "added 1/1 missing day(s)"
     }
   },
   "counts": {
-    "doji": 179,
+    "doji": 180,
     "xau": 129,
-    "fx": 185,
-    "converted": 185
+    "fx": 186,
+    "converted": 186
   }
 }
