@@ -1774,6 +1774,15 @@
       "rateDate": "2026-12-23",
       "filled": false,
       "src": "vcb-api"
+    },
+    {
+      "date": "2026-12-24",
+      "sell": 26150,
+      "transfer": 25770,
+      "buyCash": 25740,
+      "rateDate": "2026-12-24",
+      "filled": false,
+      "src": "vcb-api"
     }
   ]
 }
